@@ -1,0 +1,185 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>EasyMn: Archivo de código fuente /__w/EasyMn/EasyMn/forms/include/portapapeles.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="EasyMN.png"/></td>
+  <td id="projectalign">
+   <div id="projectname">EasyMn<span id="projectnumber">&#160;8.3</span>
+   </div>
+   <div id="projectbrief">Para enseñanza de matemática numérica</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('portapapeles_8h_source.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">portapapeles.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">// Copyright (C) 2012-2026 Jimmy Aguilar Mena</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#ifndef PORTAPAPELES_H</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#define PORTAPAPELES_H</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;QItemSelectionRange&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;QList&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;QObject&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;QStringList&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;functional&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">class </span>QAction;</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">class </span>QTableView;</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
+<div class="foldopen" id="foldopen00025" data-start="{" data-end="};">
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="classPortapapeles.html">   25</a></span><span class="keyword">class </span><a class="code hl_class" href="classPortapapeles.html">Portapapeles</a> : <span class="keyword">public</span> QObject {</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>        Q_OBJECT</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="keyword">public</span>:</div>
+<div class="foldopen" id="foldopen00029" data-start="{" data-end="};">
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="structPortapapeles_1_1Opciones.html">   29</a></span>        <span class="keyword">struct </span><a class="code hl_struct" href="structPortapapeles_1_1Opciones.html">Opciones</a> {</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="structPortapapeles_1_1Opciones.html#a39ec2c86ba555c51ad2bfe64b28a841c">   31</a></span>                <span class="keywordtype">bool</span> <a class="code hl_variable" href="structPortapapeles_1_1Opciones.html#a39ec2c86ba555c51ad2bfe64b28a841c">pegar</a> = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="structPortapapeles_1_1Opciones.html#aa209d7fe5efdc96e440c4b7a75390070">   34</a></span>                std::function&lt;bool(<span class="keywordtype">int</span>)&gt; <a class="code hl_variable" href="structPortapapeles_1_1Opciones.html#aa209d7fe5efdc96e440c4b7a75390070">columna</a>;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="structPortapapeles_1_1Opciones.html#a84c54e860a8febbe5c322ed60d7983ce">   37</a></span>                std::function&lt;void(<span class="keywordtype">int</span>)&gt; <a class="code hl_variable" href="structPortapapeles_1_1Opciones.html#a84c54e860a8febbe5c322ed60d7983ce">filas</a>;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>        };</div>
+</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="classPortapapeles.html#a220806dc848464caedf7fc99f4f1eef1">   41</a></span>        <span class="keyword">static</span> <a class="code hl_class" href="classPortapapeles.html">Portapapeles</a> *<a class="code hl_function" href="classPortapapeles.html#a220806dc848464caedf7fc99f4f1eef1">instala</a>(QTableView *vista,</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>                                     <span class="keyword">const</span> <a class="code hl_struct" href="structPortapapeles_1_1Opciones.html">Opciones</a> &amp;opciones);</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        <span class="keyword">static</span> <a class="code hl_class" href="classPortapapeles.html">Portapapeles</a> *<a class="code hl_function" href="classPortapapeles.html#a220806dc848464caedf7fc99f4f1eef1">instala</a>(QTableView *vista)</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>        {</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>                <span class="keywordflow">return</span> <a class="code hl_function" href="classPortapapeles.html#a220806dc848464caedf7fc99f4f1eef1">instala</a>(vista, <a class="code hl_struct" href="structPortapapeles_1_1Opciones.html">Opciones</a>());</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        }</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="classPortapapeles.html#a8da9f33ec82b6357c1ea390ffb002109">   49</a></span>        QString <a class="code hl_function" href="classPortapapeles.html#a8da9f33ec82b6357c1ea390ffb002109">texto</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="classPortapapeles.html#a1fef1b51837df665704c811ebcdb87b2">   52</a></span>        <span class="keywordtype">int</span> <a class="code hl_function" href="classPortapapeles.html#a1fef1b51837df665704c811ebcdb87b2">pega</a>(<span class="keyword">const</span> QString &amp;<a class="code hl_function" href="classPortapapeles.html#a8da9f33ec82b6357c1ea390ffb002109">texto</a>);</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="classPortapapeles.html#a15e89824d3423407671a197c74fa722e">   56</a></span>        <span class="keyword">static</span> QList&lt;QStringList&gt; <a class="code hl_function" href="classPortapapeles.html#a15e89824d3423407671a197c74fa722e">lee</a>(<span class="keyword">const</span> QString &amp;<a class="code hl_function" href="classPortapapeles.html#a8da9f33ec82b6357c1ea390ffb002109">texto</a>);</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span> </div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span><span class="keyword">public</span> slots:</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>        <span class="keywordtype">void</span> copia();</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>        <span class="keywordtype">void</span> pegaPortapapeles();</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>        <span class="keywordtype">void</span> borra();</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span> </div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>        <span class="keywordtype">bool</span> eventFilter(QObject *objeto, QEvent *evento) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span> </div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>        <a class="code hl_class" href="classPortapapeles.html">Portapapeles</a>(QTableView *vista, <span class="keyword">const</span> <a class="code hl_struct" href="structPortapapeles_1_1Opciones.html">Opciones</a> &amp;opciones);</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>        <span class="keywordtype">void</span> traduce();</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>        QTableView *vista;</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>        <a class="code hl_struct" href="structPortapapeles_1_1Opciones.html">Opciones</a> opciones;</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>        QAction *accionCopiar, *accionPegar = <span class="keyword">nullptr</span>, *accionBorrar = <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span> </div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>        <span class="keywordtype">bool</span> esdatos(<span class="keywordtype">int</span> columna) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>        <span class="keywordtype">bool</span> editable(<span class="keywordtype">int</span> fila, <span class="keywordtype">int</span> columna) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>        <span class="keywordtype">bool</span> vacia(<span class="keywordtype">int</span> fila, <span class="keywordtype">int</span> columna);</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>        QList&lt;QItemSelectionRange&gt; seleccion() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>};</div>
+</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span> </div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span><span class="preprocessor">#endif </span><span class="comment">// PORTAPAPELES_H</span></div>
+<div class="ttc" id="aclassPortapapeles_html"><div class="ttname"><a href="classPortapapeles.html">Portapapeles</a></div><div class="ttdef"><b>Definition</b> portapapeles.h:25</div></div>
+<div class="ttc" id="aclassPortapapeles_html_a15e89824d3423407671a197c74fa722e"><div class="ttname"><a href="classPortapapeles.html#a15e89824d3423407671a197c74fa722e">Portapapeles::lee</a></div><div class="ttdeci">static QList&lt; QStringList &gt; lee(const QString &amp;texto)</div></div>
+<div class="ttc" id="aclassPortapapeles_html_a1fef1b51837df665704c811ebcdb87b2"><div class="ttname"><a href="classPortapapeles.html#a1fef1b51837df665704c811ebcdb87b2">Portapapeles::pega</a></div><div class="ttdeci">int pega(const QString &amp;texto)</div></div>
+<div class="ttc" id="aclassPortapapeles_html_a220806dc848464caedf7fc99f4f1eef1"><div class="ttname"><a href="classPortapapeles.html#a220806dc848464caedf7fc99f4f1eef1">Portapapeles::instala</a></div><div class="ttdeci">static Portapapeles * instala(QTableView *vista, const Opciones &amp;opciones)</div><div class="ttdoc">Agrega las acciones a la tabla; el objeto es hijo de la tabla.</div></div>
+<div class="ttc" id="aclassPortapapeles_html_a8da9f33ec82b6357c1ea390ffb002109"><div class="ttname"><a href="classPortapapeles.html#a8da9f33ec82b6357c1ea390ffb002109">Portapapeles::texto</a></div><div class="ttdeci">QString texto() const</div><div class="ttdoc">Texto de las celdas seleccionadas (o de la actual si no hay seleccion)</div></div>
+<div class="ttc" id="astructPortapapeles_1_1Opciones_html"><div class="ttname"><a href="structPortapapeles_1_1Opciones.html">Portapapeles::Opciones</a></div><div class="ttdef"><b>Definition</b> portapapeles.h:29</div></div>
+<div class="ttc" id="astructPortapapeles_1_1Opciones_html_a39ec2c86ba555c51ad2bfe64b28a841c"><div class="ttname"><a href="structPortapapeles_1_1Opciones.html#a39ec2c86ba555c51ad2bfe64b28a841c">Portapapeles::Opciones::pegar</a></div><div class="ttdeci">bool pegar</div><div class="ttdoc">Si es falso solo se puede copiar (tablas de resultados)</div><div class="ttdef"><b>Definition</b> portapapeles.h:31</div></div>
+<div class="ttc" id="astructPortapapeles_1_1Opciones_html_a84c54e860a8febbe5c322ed60d7983ce"><div class="ttname"><a href="structPortapapeles_1_1Opciones.html#a84c54e860a8febbe5c322ed60d7983ce">Portapapeles::Opciones::filas</a></div><div class="ttdeci">std::function&lt; void(int)&gt; filas</div><div class="ttdef"><b>Definition</b> portapapeles.h:37</div></div>
+<div class="ttc" id="astructPortapapeles_1_1Opciones_html_aa209d7fe5efdc96e440c4b7a75390070"><div class="ttname"><a href="structPortapapeles_1_1Opciones.html#aa209d7fe5efdc96e440c4b7a75390070">Portapapeles::Opciones::columna</a></div><div class="ttdeci">std::function&lt; bool(int)&gt; columna</div><div class="ttdef"><b>Definition</b> portapapeles.h:34</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_9dbe3317d04b259e5582aecba81cb3e5.html">forms</a></li><li class="navelem"><a class="el" href="dir_c5361cc248d9c7a59f731d6e9dcccaac.html">include</a></li><li class="navelem"><b>portapapeles.h</b></li>
+    <li class="footer"><b>EasyMn</b> es creado y mantenido por <b>Dr. Jimmy Aguilar Mena</b>. Documentación Generada el Domingo, 27 de diciembre de 2026</li>
+  </ul>
+</div>
+</body>
+</html>

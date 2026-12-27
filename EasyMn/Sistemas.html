@@ -1,0 +1,126 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>EasyMn: Solución de Sistemas:</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="EasyMN.png"/></td>
+  <td id="projectalign">
+   <div id="projectname">EasyMn<span id="projectnumber">&#160;8.3</span>
+   </div>
+   <div id="projectbrief">Para enseñanza de matemática numérica</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('Sistemas.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">Solución de Sistemas:</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><div class="image">
+<img src="application_view_columns.png" alt="" width="10cm"/>
+<div class="caption">
+Solución de Sistemas</div></div>
+<p>Esta sección permite obtener la solución de sistemas de ecuaciones lineales mediante los métodos de Gauss, Jacobi, Seidel y SOR. Una vez seleccionado el método se procede a elegir el origen de los datos que puede ser manual o a partir de un fichero de datos externos.</p>
+<p>El fichero para la entrada de datos sigue un formato propio pero sencillo y puede obtenerse a partir de los datos de pantalla en la opción Archivo-&gt;"Exportar Matriz a Fichero". En el caso de que el sistema no tenga solución, el programa comprueba automáticamente que el determinante del mismo no sea cero.</p>
+<p>Una tabla con datos de interés aparecerá a la derecha del botón iteraciones una vez se presione el botón calcular. En el caso de que el determinante sea nulo o el factor de convergencia sea mayor que 1 (para el caso de los métodos iterativos), el programa mostrará el correspondiente mensaje de error e interrumpirá el cálculo con el objetivo de evitar ciclos sin fin.</p>
+<p>El método SOR (sobre-relajación sucesiva) es el de Seidel con un factor de relajación omega, que se escribe en el campo "Omega" (solo se habilita al elegir SOR; por defecto 1.25). En cada iteración cada componente nueva se calcula como en Seidel y se mezcla con la anterior: x_i = (1 - omega)·x_i + omega·(valor de Seidel). Con omega = 1 es exactamente el método de Seidel; con 1 &lt; omega &lt; 2 hay sobre-relajación, que avanza más que Seidel en cada paso y suele acelerar la convergencia (con un omega adecuado puede necesitar muchas menos iteraciones); con 0 &lt; omega &lt; 1 hay sub-relajación, que avanza menos y converge más despacio, pero puede ayudar cuando Seidel oscila. Fuera del intervalo 0 &lt; omega &lt; 2 el método no converge, por lo que el programa marca el campo en rojo y no calcula. Antes de calcular se comprueba el mismo factor de convergencia beta que en Seidel y se usa el mismo criterio de parada; si con el omega elegido las iteraciones divergen, el cálculo se detiene con un aviso. La tabla de iteraciones indica el omega usado.</p>
+<p>En el caso de los métodos iterativos es de suma importancia la elección del vector inicial, por lo que no se introdujo ningún valor por defecto.</p>
+<p>El botón "Ver iteraciones" se activará una vez se hayan hecho cálculos con alguno de los métodos iterativos y él permitirá mostrar una tabla con los valores de cada variable en cada iteración hasta la convergencia. Debido a que el sistema puede tener cualquier dimensión, no se incluyeron las opciones gráficas para este caso para poder mantener la estabilidad en el caso de que se solucionen sistemas de dimensión grande y evitar carencias de memoria.</p>
+<p>La opción "Archivo" da la posibilidad de guardar un resumen del último calculo realizado hasta el momento. El resumen se agrega al final del fichero, por lo que si el archivo ya existe los nuevos datos se añadirán a los anteriores sin borrarlos. En cambio, "Exportar Matriz a Fichero" reemplaza el fichero, para que se pueda abrir después. Los datos que se guardan en el fichero son los que se muestran en pantalla en el momento de la salva, por lo que si el usuario introdujo algún cambio después del último cálculo, es recomendable recalcular antes de hacer el resumen con la finalidad de que los datos guardados sean confiables. El programa no incluye ninguna prevención de errores para ese caso en particular.</p>
+<p>La matriz ampliada se puede pegar desde una hoja de cálculo sin la columna "=": esa columna se salta al pegar y al copiar, y si el sistema pegado tiene más ecuaciones la dimensión crece.</p>
+<p>Por último es importante aclarar que no se deben dejar espacios en blanco en la matriz ampliada del sistema, es necesario introducir siempre algún valor aunque sea 0 para que el programa funcione correctamente </p>
+</div></div><!-- contents -->
+</div><!-- PageDoc -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer"><b>EasyMn</b> es creado y mantenido por <b>Dr. Jimmy Aguilar Mena</b>. Documentación Generada el Domingo, 27 de diciembre de 2026</li>
+  </ul>
+</div>
+</body>
+</html>

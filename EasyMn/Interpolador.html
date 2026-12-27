@@ -1,0 +1,142 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>EasyMn: Interpolación polinomial:</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="EasyMN.png"/></td>
+  <td id="projectalign">
+   <div id="projectname">EasyMn<span id="projectnumber">&#160;8.3</span>
+   </div>
+   <div id="projectbrief">Para enseñanza de matemática numérica</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('Interpolador.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">Interpolación polinomial:</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><div class="image">
+<img src="chart_line.png" alt="" width="10cm"/>
+<div class="caption">
+Solución de Sistemas</div></div>
+<p>Esta sección realiza la interpolación polinomial de datos por los métodos de Lagrange, Newton y solución de sistemas, y también la interpolación con splines cúbicos. Los datos pueden ser importados de un fichero, generados a partir de una función o introducidos manualmente.</p>
+<h2><a class="anchor" id="autotoc_md41"></a>
+Fenómeno de Runge y nodos de Chebyshev</h2>
+<p>Al generar los datos a partir de una función ("Función"), la tabla se llena con el número de nodos indicado en el intervalo. Por defecto los puntos son equidistantes e incluyen los dos extremos. Con muchos puntos equidistantes el polinomio interpolador, aunque pasa por todos los nodos, oscila mucho entre ellos cerca de los extremos, y las oscilaciones crecen al aumentar el número de nodos: es el fenómeno de Runge. Se ve bien con f(x) = 1/(1+25*x^2) en [-1 ; 1]: con 11 puntos equidistantes el error máximo del polinomio es de casi 2, cerca de x = -0.94 y x = 0.94.</p>
+<p>Si se marca "Nodos de Chebyshev", la tabla se llena en cambio con los nodos de Chebyshev del intervalo [a ; b]: </p><pre class="fragment">x_k = (a+b)/2 + (b-a)/2 * cos((2k+1)*pi/(2n)),   k = 0, 1, ..., n-1
+</pre><p> ordenados de menor a mayor, donde n es el número de nodos. Son los ceros del polinomio de Chebyshev de grado n llevados al intervalo: están más juntos cerca de los extremos y más separados en el centro. No incluyen los extremos a y b (el primero y el último quedan un poco hacia dentro). Con estos nodos el polinomio interpolador no oscila: en el ejemplo anterior, con 11 nodos de Chebyshev el error máximo baja a unos 0.11, y al aumentar el número de nodos el error disminuye. Al marcar o desmarcar la opción la tabla se vuelve a llenar y los puntos se dibujan otra vez, igual que al cambiar la función, el intervalo o el número de nodos; después hay que presionar "Calcular" para obtener el nuevo polinomio. El resumen indica si se usaron nodos de Chebyshev. La opción solo está en esta sección; el ajuste de curvas usa siempre puntos equidistantes.</p>
+<h2><a class="anchor" id="autotoc_md42"></a>
+Splines cúbicos</h2>
+<p>Con muchos nodos el polinomio interpolador tiene un grado alto y, aunque pasa por todos los nodos, suele oscilar mucho entre ellos, sobre todo cerca de los extremos (el fenómeno de Runge, ver arriba). El método "Splines cúbicos" no usa un solo polinomio: en cada intervalo entre dos nodos consecutivos usa un polinomio cúbico distinto (un tramo). Los tramos pasan por los nodos y se unen de forma suave, con la primera y la segunda derivada continuas. Como cada tramo es solo de grado 3 y depende sobre todo de los nodos cercanos, la curva no oscila aunque haya muchos puntos.</p>
+<p>Los splines son naturales: la segunda derivada es cero en el primer y en el último nodo, como una regla flexible que se deja libre en los extremos. Las segundas derivadas en los nodos interiores se obtienen de un sistema tridiagonal, que se resuelve con el algoritmo de Thomas. Hacen falta al menos dos nodos con valores de x distintos; con dos nodos el spline es la recta que los une. Los nodos pueden estar en cualquier orden: se ordenan por x.</p>
+<p>Al presionar "Calcular" el campo "Spline" indica cuántos tramos tiene, y el botón "Ver tramos" (el de las diferencias divididas en el método de Newton) abre una tabla con una fila por tramo: el intervalo [x0 ; x1] ("Desde" y "Hasta") y los coeficientes a, b, c y d de </p><pre class="fragment">s(x) = a + b(x-x0) + c(x-x0)^2 + d(x-x0)^3
+</pre><p> En el primer tramo c es cero, porque la segunda derivada es cero en el primer nodo. La tabla se puede copiar para usarla en otro programa. El gráfico muestra el spline como una sola curva y, al escribir un valor en "x:" o hacer clic en el gráfico, se muestra el valor del spline en ese punto. Fuera de los nodos el spline continúa con el primer o el último tramo, que se dibuja en un azul tenue. "Guardar Resumen" guarda los datos y los tramos, uno por línea, con una fórmula que se puede pegar en un campo de función, por ejemplo en el <a class="el" href="Graficador.html">graficador</a>.</p>
+<h2><a class="anchor" id="autotoc_md43"></a>
+El sistema de ecuaciones</h2>
+<p>Dos de los métodos resuelven un sistema de ecuaciones lineales, y después de calcular el botón "Ver sistema" lo muestra en una tabla: una fila por ecuación con el coeficiente de cada incógnita, el signo "=" y el lado derecho (b), como en la sección de <a class="el" href="Sistemas.html">sistemas de ecuaciones</a>, y en la última fila la solución. Los valores se pueden copiar.</p>
+<ul>
+<li>Con "Sistema de ecuaciones" es el sistema de Vandermonde: las incógnitas son los coeficientes a0, a1, ... del polinomio a0 + a1·x + a2·x² + ..., y la fila de cada nodo dice que el polinomio vale y en su x. Con muchos nodos la matriz tiene números muy distintos (las potencias de x crecen rápido): el sistema está mal condicionado y su solución puede perder precisión.</li>
+<li>Con "Splines cúbicos" es el sistema tridiagonal de las segundas derivadas M1, M2, ... en los nodos interiores, de menor a mayor x. La fila del nodo i es h(i-1)·M(i-1) + 2(h(i-1)+h(i))·M(i) + h(i)·M(i+1) = 6(p(i) - p(i-1)), donde h(i) es el largo del intervalo que empieza en el nodo i y p(i) su pendiente. Con dos nodos no hay nodos interiores ni sistema.</li>
+</ul>
+<p>Lagrange y Newton escriben el polinomio directamente, sin resolver un sistema, por lo que con ellos el botón está desactivado. También se desactiva al cambiar los datos o el método.</p>
+<p>En la opción "Ir a Ajuste" se pasa directamente a la sección de ajuste de funciones copiando los datos. En esa otra sección existe una opción similar para el retorno en el caso de que sea necesario. Las opciones de copia y exportación de datos es la misma que en todas las otras secciones.</p>
+<p>Las tablas se pueden copiar y pegar como en una hoja de cálculo (LibreOffice, Excel o un editor de texto): seleccione las celdas y use Ctrl+C, Ctrl+V y Supr, o las opciones "Copiar", "Pegar" y "Borrar" del menú del botón derecho. Las celdas pegadas pueden estar separadas por tabuladores, punto y coma o espacios, y se aceptan números con coma decimal. Si se pegan más filas de las que tiene la tabla, el número de nodos crece. Un solo valor pegado se copia en todas las celdas seleccionadas. Las tablas de resultados de todas las secciones también se pueden copiar.</p>
+<p>Después de calcular, al escribir un valor en "x:" o hacer clic en el gráfico se muestra el valor del polinomio o del spline en ese punto. En el gráfico se marca con dos líneas claras del mismo color: una vertical en x y otra horizontal en y, que se cruzan sobre la curva, y los valores de x y de y aparecen junto a los ejes. Al borrar el valor de x o calcular otra vez, las líneas se quitan. Antes del primer nodo y después del último la curva sigue en un azul tenue hasta el borde de la vista, también al ampliar o desplazar el gráfico: es la extrapolación, que suele alejarse de los datos.</p>
+<p>Los gráficos se pueden exportar a formato png, jpeg y pdf desde la opción exportar de esquina izquierda superior. Se ha agregado una opción exportar datos para guardar los datos de las tablas a un fichero de texto. Si no se escribe la extensión, se agrega .txt (o .png, .jpg o .pdf en los gráficos).</p>
+<p>En la opción de exportar resumen se siguen las pautas de las opciones anteriores exportando a formato de texto plano un resumen con los datos más importantes del último cálculo realizado. </p>
+</div></div><!-- contents -->
+</div><!-- PageDoc -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer"><b>EasyMn</b> es creado y mantenido por <b>Dr. Jimmy Aguilar Mena</b>. Documentación Generada el Domingo, 27 de diciembre de 2026</li>
+  </ul>
+</div>
+</body>
+</html>

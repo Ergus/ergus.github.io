@@ -1,0 +1,27 @@
+var classGrafico =
+[
+    [ "Campo", "classGrafico.html#af69c892fb04fc8f42220a312a5c122ac", null ],
+    [ "Funcion", "classGrafico.html#a57bfc9426ff791655d74d3bf4573dda6", null ],
+    [ "~Grafico", "classGrafico.html#a6ed64a494866bd7b6e4e523fc56e7c21", null ],
+    [ "actualiza", "classGrafico.html#ac22e7ca5e4a7a6f8962155a2681ea953", null ],
+    [ "amplia", "classGrafico.html#a9e449c554410a6eb572451c5125a0886", null ],
+    [ "amplia", "classGrafico.html#a154a71a7a81c34c3adf4df00ebb653d4", null ],
+    [ "area", "classGrafico.html#a9649c9908f88bf4a1f843a55eecba920", null ],
+    [ "areaPixeles", "classGrafico.html#ad5d405fc2b21ae92e5b2d86f9bb68836", null ],
+    [ "desplaza", "classGrafico.html#a50655c02f902a0bdc53f45ea1caf5f85", null ],
+    [ "dibujado", "classGrafico.html#ac7fd71ae99ecc8f0765fb32b7d069c06", null ],
+    [ "ejex", "classGrafico.html#a7576a59143609e2afeaf889cbb74e801", null ],
+    [ "etiquetay", "classGrafico.html#aca0426ad75096f5042720b53ef145919", null ],
+    [ "frente", "classGrafico.html#a71bd958e68a5b76510618692bd1cd54e", null ],
+    [ "horizontal", "classGrafico.html#af23a83d4caa97c88fa2185111d9cfb78", null ],
+    [ "imagen", "classGrafico.html#a96f6e27ccac0fa6730bc9d3803c444f9", null ],
+    [ "keyPressEvent", "classGrafico.html#adddedba3b17b1fa4d940347927f0249b", null ],
+    [ "leyenda", "classGrafico.html#aca31c5d5f39ae72be7a8308dd1ea52da", null ],
+    [ "mouseClick", "classGrafico.html#a29ce63156d806070cf50b00174a23426", null ],
+    [ "oscuro", "classGrafico.html#ad25ce4517921b8927e90bb5498ac2f55", null ],
+    [ "puntos", "classGrafico.html#ac55e7c34bb91a9ed2bd72abb6f9a8892", null ],
+    [ "restablece", "classGrafico.html#a091384fdaadcf0c2bbd79c715867b03f", null ],
+    [ "setDraw", "classGrafico.html#a59afe78820b2f7028c580c58da1592d4", null ],
+    [ "titulo", "classGrafico.html#a5f1b680fec454ff6911df0c0944ee081", null ],
+    [ "vista", "classGrafico.html#a03f6442690c108903a3c8c8d6e5f0838", null ]
+];

@@ -1,0 +1,26 @@
+var annotated_dup =
+[
+    [ "About", "classAbout.html", null ],
+    [ "Completador", "classCompletador.html", null ],
+    [ "Dibujante", "classDibujante.html", "classDibujante" ],
+    [ "Exponentes", "classExponentes.html", "classExponentes" ],
+    [ "FormInterIter", "classFormInterIter.html", "classFormInterIter" ],
+    [ "FormPlotIter", "classFormPlotIter.html", null ],
+    [ "FormSisIter", "classFormSisIter.html", "classFormSisIter" ],
+    [ "FormSistema", "classFormSistema.html", "classFormSistema" ],
+    [ "Grafico", "classGrafico.html", "classGrafico" ],
+    [ "Idioma", "classIdioma.html", null ],
+    [ "MainAjuste", "classMainAjuste.html", "classMainAjuste" ],
+    [ "MainALL", "classMainALL.html", "classMainALL" ],
+    [ "MainBase", "classMainBase.html", "classMainBase" ],
+    [ "MainEDO", "classMainEDO.html", "classMainEDO" ],
+    [ "MainIntegra", "classMainIntegra.html", null ],
+    [ "MainInterpol", "classMainInterpol.html", "classMainInterpol" ],
+    [ "MainNodos", "classMainNodos.html", "classMainNodos" ],
+    [ "MainPlot", "classMainPlot.html", null ],
+    [ "MainRaiz", "classMainRaiz.html", null ],
+    [ "MainSistema", "classMainSistema.html", null ],
+    [ "ModeloTabla", "classModeloTabla.html", "classModeloTabla" ],
+    [ "Portapapeles", "classPortapapeles.html", "classPortapapeles" ],
+    [ "Tema", "classTema.html", null ]
+];

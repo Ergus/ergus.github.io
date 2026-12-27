@@ -1,0 +1,272 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>EasyMn: Archivo de código fuente /__w/EasyMn/EasyMn/forms/include/grafico.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="EasyMN.png"/></td>
+  <td id="projectalign">
+   <div id="projectname">EasyMn<span id="projectnumber">&#160;8.3</span>
+   </div>
+   <div id="projectbrief">Para enseñanza de matemática numérica</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('grafico_8h_source.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">grafico.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">// Copyright (C) 2012-2026 Jimmy Aguilar Mena</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#ifndef GRAFICO_H</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#define GRAFICO_H</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;QColor&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;QImage&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;QList&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;QPointF&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;QVariantMap&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;QQuickWidget&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;QRectF&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &lt;QSizeF&gt;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;QString&gt;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &lt;QTimer&gt;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &lt;QVariantList&gt;</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#include &lt;functional&gt;</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="preprocessor">#include &quot;datos.h&quot;</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span> </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword">class </span>QAction;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keyword">class </span>QIODevice;</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span> </div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="keyword">class </span><a class="code hl_class" href="classGrafico.html">Grafico</a>;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span> </div>
+<div class="foldopen" id="foldopen00027" data-start="{" data-end="};">
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="classDibujante.html">   27</a></span><span class="keyword">class </span><a class="code hl_class" href="classDibujante.html">Dibujante</a> {</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        <span class="keyword">virtual</span> <a class="code hl_class" href="classDibujante.html">~Dibujante</a>() = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="classDibujante.html#a2598406532d3857f868c2509bf95512b">   31</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classDibujante.html#a2598406532d3857f868c2509bf95512b">dibuja</a>(<a class="code hl_class" href="classGrafico.html">Grafico</a> &amp;g) = 0;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>};</div>
+</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
+<div class="foldopen" id="foldopen00053" data-start="{" data-end="};">
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="classGrafico.html">   53</a></span><span class="keyword">class </span><a class="code hl_class" href="classGrafico.html">Grafico</a> : <span class="keyword">public</span> QQuickWidget {</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>        Q_OBJECT</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span> </div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>        <span class="keyword">explicit</span> <a class="code hl_class" href="classGrafico.html">Grafico</a>(QWidget *parent = <span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="classGrafico.html#a6ed64a494866bd7b6e4e523fc56e7c21">   59</a></span>        <a class="code hl_function" href="classGrafico.html#a6ed64a494866bd7b6e4e523fc56e7c21">~Grafico</a>() <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno"><a class="line" href="classGrafico.html#a59afe78820b2f7028c580c58da1592d4">   63</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classGrafico.html#a59afe78820b2f7028c580c58da1592d4">setDraw</a>(<a class="code hl_class" href="classDibujante.html">Dibujante</a> &amp;dibujo);</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>        <span class="keywordtype">void</span> setSize(<span class="keywordtype">int</span> w, <span class="keywordtype">int</span> h);</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="classGrafico.html#ac22e7ca5e4a7a6f8962155a2681ea953">   66</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classGrafico.html#ac22e7ca5e4a7a6f8962155a2681ea953">actualiza</a>();</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span> </div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno"><a class="line" href="classGrafico.html#a03f6442690c108903a3c8c8d6e5f0838">   69</a></span>        QRectF <a class="code hl_function" href="classGrafico.html#a03f6442690c108903a3c8c8d6e5f0838">vista</a>();</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno"><a class="line" href="classGrafico.html#ad5d405fc2b21ae92e5b2d86f9bb68836">   72</a></span>        QSizeF <a class="code hl_function" href="classGrafico.html#ad5d405fc2b21ae92e5b2d86f9bb68836">areaPixeles</a>();</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno"><a class="line" href="classGrafico.html#a9e449c554410a6eb572451c5125a0886">   74</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classGrafico.html#a9e449c554410a6eb572451c5125a0886">amplia</a>(<span class="keywordtype">double</span> factor, <span class="keywordtype">double</span> x, <span class="keywordtype">double</span> y);</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno"><a class="line" href="classGrafico.html#a154a71a7a81c34c3adf4df00ebb653d4">   76</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classGrafico.html#a154a71a7a81c34c3adf4df00ebb653d4">amplia</a>(<span class="keywordtype">double</span> factorx, <span class="keywordtype">double</span> factory, <span class="keywordtype">double</span> x, <span class="keywordtype">double</span> y);</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno"><a class="line" href="classGrafico.html#a50655c02f902a0bdc53f45ea1caf5f85">   78</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classGrafico.html#a50655c02f902a0bdc53f45ea1caf5f85">desplaza</a>(<span class="keywordtype">double</span> dx, <span class="keywordtype">double</span> dy);</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno"><a class="line" href="classGrafico.html#a091384fdaadcf0c2bbd79c715867b03f">   80</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classGrafico.html#a091384fdaadcf0c2bbd79c715867b03f">restablece</a>();</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno"><a class="line" href="classGrafico.html#ac7fd71ae99ecc8f0765fb32b7d069c06">   83</a></span>        QVariantList <a class="code hl_function" href="classGrafico.html#ac7fd71ae99ecc8f0765fb32b7d069c06">dibujado</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span> </div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno"><a class="line" href="classGrafico.html#a96f6e27ccac0fa6730bc9d3803c444f9">   86</a></span>        QImage <a class="code hl_function" href="classGrafico.html#a96f6e27ccac0fa6730bc9d3803c444f9">imagen</a>();</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno"><a class="line" href="classGrafico.html#aa78c5d9d766588301e5ca526f740f509">   89</a></span>        <span class="keyword">static</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classGrafico.html#aa78c5d9d766588301e5ca526f740f509">guardaPDF</a>(<span class="keyword">const</span> QImage &amp;img, QIODevice *fichero);</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span> </div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno"><a class="line" href="classGrafico.html#ad25ce4517921b8927e90bb5498ac2f55">   92</a></span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="classGrafico.html#ad25ce4517921b8927e90bb5498ac2f55">oscuro</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno"><a class="line" href="classGrafico.html#a71bd958e68a5b76510618692bd1cd54e">   95</a></span>        QColor <a class="code hl_function" href="classGrafico.html#a71bd958e68a5b76510618692bd1cd54e">frente</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>        QColor azul() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span> </div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno"><a class="line" href="classGrafico.html#a5f1b680fec454ff6911df0c0944ee081">   99</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classGrafico.html#a5f1b680fec454ff6911df0c0944ee081">titulo</a>(<span class="keyword">const</span> QString &amp;texto);</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>        <span class="keywordtype">void</span> rangos(<span class="keywordtype">double</span> xmin, <span class="keywordtype">double</span> xmax, <span class="keywordtype">double</span> ymin, <span class="keywordtype">double</span> ymax);</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>        <span class="keywordtype">void</span> curva(<span class="keyword">const</span> Datos &amp;x, <span class="keyword">const</span> Datos &amp;y, <span class="keyword">const</span> QColor &amp;color);</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno"><a class="line" href="classGrafico.html#ac55e7c34bb91a9ed2bd72abb6f9a8892">  104</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classGrafico.html#ac55e7c34bb91a9ed2bd72abb6f9a8892">puntos</a>(<span class="keyword">const</span> Datos &amp;x, <span class="keyword">const</span> Datos &amp;y, <span class="keyword">const</span> QColor &amp;color,</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>                    <span class="keyword">const</span> QString &amp;forma = <span class="stringliteral">&quot;circulo&quot;</span>);</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>        <span class="keywordtype">void</span> segmento(<span class="keywordtype">double</span> x1, <span class="keywordtype">double</span> y1, <span class="keywordtype">double</span> x2, <span class="keywordtype">double</span> y2,</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>                      <span class="keyword">const</span> QColor &amp;color);</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>        <span class="keywordtype">void</span> punto(<span class="keywordtype">double</span> x, <span class="keywordtype">double</span> y, <span class="keyword">const</span> QColor &amp;color,</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>                   <span class="keyword">const</span> QString &amp;forma = <span class="stringliteral">&quot;circulo&quot;</span>);</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno"><a class="line" href="classGrafico.html#a9649c9908f88bf4a1f843a55eecba920">  111</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classGrafico.html#a9649c9908f88bf4a1f843a55eecba920">area</a>(<span class="keyword">const</span> Datos &amp;x, <span class="keyword">const</span> Datos &amp;y, <span class="keyword">const</span> QColor &amp;color);</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno"><a class="line" href="classGrafico.html#a57bfc9426ff791655d74d3bf4573dda6">  118</a></span>        <span class="keyword">using </span><a class="code hl_typedef" href="classGrafico.html#a57bfc9426ff791655d74d3bf4573dda6">Funcion</a> = std::function&lt;double(<span class="keywordtype">double</span>)&gt;;</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>        <span class="keywordtype">void</span> funcion(<span class="keyword">const</span> <a class="code hl_typedef" href="classGrafico.html#a57bfc9426ff791655d74d3bf4573dda6">Funcion</a> &amp;f, <span class="keywordtype">double</span> a, <span class="keywordtype">double</span> b, <span class="keyword">const</span> QColor &amp;color,</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>                     <span class="keywordtype">int</span> n = 200, <span class="keywordtype">bool</span> soloab = <span class="keyword">false</span>);</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno"><a class="line" href="classGrafico.html#af69c892fb04fc8f42220a312a5c122ac">  126</a></span>        <span class="keyword">using </span><a class="code hl_typedef" href="classGrafico.html#af69c892fb04fc8f42220a312a5c122ac">Campo</a> = std::function&lt;double(<span class="keywordtype">double</span>, <span class="keywordtype">double</span>)&gt;;</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>        <span class="keywordtype">void</span> campo(<span class="keyword">const</span> <a class="code hl_typedef" href="classGrafico.html#af69c892fb04fc8f42220a312a5c122ac">Campo</a> &amp;f, <span class="keyword">const</span> QColor &amp;color, <span class="keywordtype">int</span> nx = 20,</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>                   <span class="keywordtype">int</span> ny = 15);</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno"><a class="line" href="classGrafico.html#af23a83d4caa97c88fa2185111d9cfb78">  130</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classGrafico.html#af23a83d4caa97c88fa2185111d9cfb78">horizontal</a>(<span class="keywordtype">double</span> y, <span class="keyword">const</span> QColor &amp;color, <span class="keywordtype">double</span> ancho = 2);</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>        <span class="keywordtype">void</span> vertical(<span class="keywordtype">double</span> x, <span class="keyword">const</span> QColor &amp;color, <span class="keywordtype">double</span> ancho = 2);</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno"><a class="line" href="classGrafico.html#aca0426ad75096f5042720b53ef145919">  135</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classGrafico.html#aca0426ad75096f5042720b53ef145919">etiquetay</a>(<span class="keywordtype">double</span> y, <span class="keyword">const</span> QString &amp;texto, <span class="keyword">const</span> QColor &amp;color);</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>        <span class="keywordtype">void</span> etiquetax(<span class="keywordtype">double</span> x, <span class="keyword">const</span> QString &amp;texto, <span class="keyword">const</span> QColor &amp;color);</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno"><a class="line" href="classGrafico.html#aca31c5d5f39ae72be7a8308dd1ea52da">  139</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classGrafico.html#aca31c5d5f39ae72be7a8308dd1ea52da">leyenda</a>(<span class="keyword">const</span> QString &amp;texto, <span class="keyword">const</span> QColor &amp;color);</div>
+<div class="foldopen" id="foldopen00142" data-start="{" data-end="}">
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno"><a class="line" href="classGrafico.html#a7576a59143609e2afeaf889cbb74e801">  142</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classGrafico.html#a7576a59143609e2afeaf889cbb74e801">ejex</a>()</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>        {</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>                <a class="code hl_function" href="classGrafico.html#af23a83d4caa97c88fa2185111d9cfb78">horizontal</a>(0, <a class="code hl_function" href="classGrafico.html#ad25ce4517921b8927e90bb5498ac2f55">oscuro</a>() ? colorEjeOscuro : colorEje, 1.5);</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>        }</div>
+</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>        <span class="keyword">static</span> <span class="keyword">inline</span> <span class="keyword">const</span> QColor colorEje{ 40, 40, 40 };</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>        <span class="keyword">static</span> <span class="keyword">inline</span> <span class="keyword">const</span> QColor colorEjeOscuro{ 200, 200, 200 };</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span> </div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>signals:</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno"><a class="line" href="classGrafico.html#a29ce63156d806070cf50b00174a23426">  151</a></span>        <span class="keywordtype">void</span> <a class="code hl_signal" href="classGrafico.html#a29ce63156d806070cf50b00174a23426">mouseClick</a>(<span class="keywordtype">double</span> x, <span class="keywordtype">double</span> y, <span class="keywordtype">double</span> z);</div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span> </div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>        <span class="keywordtype">void</span> changeEvent(QEvent *event) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno"><a class="line" href="classGrafico.html#adddedba3b17b1fa4d940347927f0249b">  156</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classGrafico.html#adddedba3b17b1fa4d940347927f0249b">keyPressEvent</a>(QKeyEvent *event) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span> </div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span><span class="keyword">private</span> slots:</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>        <span class="keywordtype">void</span> clicEscena(<span class="keywordtype">double</span> x, <span class="keywordtype">double</span> y);</div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>        <span class="keywordtype">void</span> recalcula();</div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span> </div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>        <a class="code hl_class" href="classDibujante.html">Dibujante</a> *dibujo = <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>        QAction *vistaOriginal = <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>        QString textoTitulo;</div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>        <span class="keywordtype">double</span> xmin = 0, xmax = 1, ymin = 0, ymax = 1;</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>        <span class="keyword">struct </span>Elemento {</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>                QVariantMap datos;</div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>                QList&lt;QPointF&gt; puntos;</div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>        };</div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>        std::vector&lt;Elemento&gt; elementos;</div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>        <span class="keywordtype">bool</span> temaoscuro = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>        <span class="keywordtype">bool</span> yadibujado = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span> </div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>        <span class="keywordtype">bool</span> movida = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>        QRectF visible;</div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>        QRectF baseMovida;</div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>        QTimer esperaVista;</div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>        std::vector&lt;std::pair&lt;int, std::function&lt;std::vector&lt;Elemento&gt;()&gt;&gt;&gt;</div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>                tardios;</div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span> </div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>        <span class="keywordtype">void</span> ponTema();</div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>        <span class="keyword">static</span> Elemento serie(<span class="keyword">const</span> QString &amp;tipo, QList&lt;QPointF&gt; <a class="code hl_function" href="classGrafico.html#ac55e7c34bb91a9ed2bd72abb6f9a8892">puntos</a>,</div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>                              <span class="keyword">const</span> QColor &amp;color,</div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>                              <span class="keyword">const</span> QString &amp;forma = QString());</div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>        <span class="keywordtype">void</span> agrega(<span class="keyword">const</span> QString &amp;tipo, QList&lt;QPointF&gt; <a class="code hl_function" href="classGrafico.html#ac55e7c34bb91a9ed2bd72abb6f9a8892">puntos</a>,</div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>                    <span class="keyword">const</span> QColor &amp;color, <span class="keyword">const</span> QString &amp;forma = QString());</div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>};</div>
+</div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span> </div>
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span><span class="preprocessor">#endif </span><span class="comment">// GRAFICO_H</span></div>
+<div class="ttc" id="aclassDibujante_html"><div class="ttname"><a href="classDibujante.html">Dibujante</a></div><div class="ttdoc">Interfaz de las clases que dibujan en un Grafico (sustituye a mglDraw)</div><div class="ttdef"><b>Definition</b> grafico.h:27</div></div>
+<div class="ttc" id="aclassDibujante_html_a2598406532d3857f868c2509bf95512b"><div class="ttname"><a href="classDibujante.html#a2598406532d3857f868c2509bf95512b">Dibujante::dibuja</a></div><div class="ttdeci">virtual void dibuja(Grafico &amp;g)=0</div><div class="ttdoc">Describe el grafico llamando a las primitivas de g.</div></div>
+<div class="ttc" id="aclassGrafico_html"><div class="ttname"><a href="classGrafico.html">Grafico</a></div><div class="ttdef"><b>Definition</b> grafico.h:53</div></div>
+<div class="ttc" id="aclassGrafico_html_a03f6442690c108903a3c8c8d6e5f0838"><div class="ttname"><a href="classGrafico.html#a03f6442690c108903a3c8c8d6e5f0838">Grafico::vista</a></div><div class="ttdeci">QRectF vista()</div><div class="ttdoc">Rango visible: x de left() a right(), y de top() a bottom()</div></div>
+<div class="ttc" id="aclassGrafico_html_a091384fdaadcf0c2bbd79c715867b03f"><div class="ttname"><a href="classGrafico.html#a091384fdaadcf0c2bbd79c715867b03f">Grafico::restablece</a></div><div class="ttdeci">void restablece()</div><div class="ttdoc">Vuelve al rango que dio el dibujante.</div></div>
+<div class="ttc" id="aclassGrafico_html_a154a71a7a81c34c3adf4df00ebb653d4"><div class="ttname"><a href="classGrafico.html#a154a71a7a81c34c3adf4df00ebb653d4">Grafico::amplia</a></div><div class="ttdeci">void amplia(double factorx, double factory, double x, double y)</div><div class="ttdoc">Igual, con un factor para cada eje (1 = el eje no cambia)</div></div>
+<div class="ttc" id="aclassGrafico_html_a29ce63156d806070cf50b00174a23426"><div class="ttname"><a href="classGrafico.html#a29ce63156d806070cf50b00174a23426">Grafico::mouseClick</a></div><div class="ttdeci">void mouseClick(double x, double y, double z)</div><div class="ttdoc">Coordenadas del grafico donde se hizo clic (z siempre es 0)</div></div>
+<div class="ttc" id="aclassGrafico_html_a50655c02f902a0bdc53f45ea1caf5f85"><div class="ttname"><a href="classGrafico.html#a50655c02f902a0bdc53f45ea1caf5f85">Grafico::desplaza</a></div><div class="ttdeci">void desplaza(double dx, double dy)</div><div class="ttdoc">Mueve el contenido de la vista dx, dy (en unidades del grafico)</div></div>
+<div class="ttc" id="aclassGrafico_html_a57bfc9426ff791655d74d3bf4573dda6"><div class="ttname"><a href="classGrafico.html#a57bfc9426ff791655d74d3bf4573dda6">Grafico::Funcion</a></div><div class="ttdeci">std::function&lt; double(double)&gt; Funcion</div><div class="ttdef"><b>Definition</b> grafico.h:118</div></div>
+<div class="ttc" id="aclassGrafico_html_a59afe78820b2f7028c580c58da1592d4"><div class="ttname"><a href="classGrafico.html#a59afe78820b2f7028c580c58da1592d4">Grafico::setDraw</a></div><div class="ttdeci">void setDraw(Dibujante &amp;dibujo)</div></div>
+<div class="ttc" id="aclassGrafico_html_a5f1b680fec454ff6911df0c0944ee081"><div class="ttname"><a href="classGrafico.html#a5f1b680fec454ff6911df0c0944ee081">Grafico::titulo</a></div><div class="ttdeci">void titulo(const QString &amp;texto)</div><div class="ttdoc">Primitivas para los dibujantes.</div></div>
+<div class="ttc" id="aclassGrafico_html_a6ed64a494866bd7b6e4e523fc56e7c21"><div class="ttname"><a href="classGrafico.html#a6ed64a494866bd7b6e4e523fc56e7c21">Grafico::~Grafico</a></div><div class="ttdeci">~Grafico() override</div><div class="ttdoc">Vacia la escena antes de destruirla (ver grafico.cpp)</div></div>
+<div class="ttc" id="aclassGrafico_html_a71bd958e68a5b76510618692bd1cd54e"><div class="ttname"><a href="classGrafico.html#a71bd958e68a5b76510618692bd1cd54e">Grafico::frente</a></div><div class="ttdeci">QColor frente() const</div></div>
+<div class="ttc" id="aclassGrafico_html_a7576a59143609e2afeaf889cbb74e801"><div class="ttname"><a href="classGrafico.html#a7576a59143609e2afeaf889cbb74e801">Grafico::ejex</a></div><div class="ttdeci">void ejex()</div><div class="ttdef"><b>Definition</b> grafico.h:142</div></div>
+<div class="ttc" id="aclassGrafico_html_a9649c9908f88bf4a1f843a55eecba920"><div class="ttname"><a href="classGrafico.html#a9649c9908f88bf4a1f843a55eecba920">Grafico::area</a></div><div class="ttdeci">void area(const Datos &amp;x, const Datos &amp;y, const QColor &amp;color)</div><div class="ttdoc">Area entre la curva y el eje y=0.</div></div>
+<div class="ttc" id="aclassGrafico_html_a96f6e27ccac0fa6730bc9d3803c444f9"><div class="ttname"><a href="classGrafico.html#a96f6e27ccac0fa6730bc9d3803c444f9">Grafico::imagen</a></div><div class="ttdeci">QImage imagen()</div><div class="ttdoc">Imagen del grafico tal como se ve, para exportarlo.</div></div>
+<div class="ttc" id="aclassGrafico_html_a9e449c554410a6eb572451c5125a0886"><div class="ttname"><a href="classGrafico.html#a9e449c554410a6eb572451c5125a0886">Grafico::amplia</a></div><div class="ttdeci">void amplia(double factor, double x, double y)</div><div class="ttdoc">Amplia (factor &lt; 1) o reduce la vista alrededor del punto (x, y)</div></div>
+<div class="ttc" id="aclassGrafico_html_aa78c5d9d766588301e5ca526f740f509"><div class="ttname"><a href="classGrafico.html#aa78c5d9d766588301e5ca526f740f509">Grafico::guardaPDF</a></div><div class="ttdeci">static bool guardaPDF(const QImage &amp;img, QIODevice *fichero)</div></div>
+<div class="ttc" id="aclassGrafico_html_ac22e7ca5e4a7a6f8962155a2681ea953"><div class="ttname"><a href="classGrafico.html#ac22e7ca5e4a7a6f8962155a2681ea953">Grafico::actualiza</a></div><div class="ttdeci">void actualiza()</div><div class="ttdoc">Vuelve a ejecutar el dibujante y envia el grafico a la escena.</div></div>
+<div class="ttc" id="aclassGrafico_html_ac55e7c34bb91a9ed2bd72abb6f9a8892"><div class="ttname"><a href="classGrafico.html#ac55e7c34bb91a9ed2bd72abb6f9a8892">Grafico::puntos</a></div><div class="ttdeci">void puntos(const Datos &amp;x, const Datos &amp;y, const QColor &amp;color, const QString &amp;forma=&quot;circulo&quot;)</div></div>
+<div class="ttc" id="aclassGrafico_html_ac7fd71ae99ecc8f0765fb32b7d069c06"><div class="ttname"><a href="classGrafico.html#ac7fd71ae99ecc8f0765fb32b7d069c06">Grafico::dibujado</a></div><div class="ttdeci">QVariantList dibujado() const</div></div>
+<div class="ttc" id="aclassGrafico_html_aca0426ad75096f5042720b53ef145919"><div class="ttname"><a href="classGrafico.html#aca0426ad75096f5042720b53ef145919">Grafico::etiquetay</a></div><div class="ttdeci">void etiquetay(double y, const QString &amp;texto, const QColor &amp;color)</div></div>
+<div class="ttc" id="aclassGrafico_html_aca31c5d5f39ae72be7a8308dd1ea52da"><div class="ttname"><a href="classGrafico.html#aca31c5d5f39ae72be7a8308dd1ea52da">Grafico::leyenda</a></div><div class="ttdeci">void leyenda(const QString &amp;texto, const QColor &amp;color)</div></div>
+<div class="ttc" id="aclassGrafico_html_ad25ce4517921b8927e90bb5498ac2f55"><div class="ttname"><a href="classGrafico.html#ad25ce4517921b8927e90bb5498ac2f55">Grafico::oscuro</a></div><div class="ttdeci">bool oscuro() const</div><div class="ttdoc">Si el grafico usa los colores del tema oscuro.</div></div>
+<div class="ttc" id="aclassGrafico_html_ad5d405fc2b21ae92e5b2d86f9bb68836"><div class="ttname"><a href="classGrafico.html#ad5d405fc2b21ae92e5b2d86f9bb68836">Grafico::areaPixeles</a></div><div class="ttdeci">QSizeF areaPixeles()</div></div>
+<div class="ttc" id="aclassGrafico_html_adddedba3b17b1fa4d940347927f0249b"><div class="ttname"><a href="classGrafico.html#adddedba3b17b1fa4d940347927f0249b">Grafico::keyPressEvent</a></div><div class="ttdeci">void keyPressEvent(QKeyEvent *event) override</div><div class="ttdoc">Las flechas mueven la vista una decima parte de su tamano.</div></div>
+<div class="ttc" id="aclassGrafico_html_af23a83d4caa97c88fa2185111d9cfb78"><div class="ttname"><a href="classGrafico.html#af23a83d4caa97c88fa2185111d9cfb78">Grafico::horizontal</a></div><div class="ttdeci">void horizontal(double y, const QColor &amp;color, double ancho=2)</div><div class="ttdoc">Rectas y=valor y x=valor que cruzan toda la vista, de ancho en pixeles.</div></div>
+<div class="ttc" id="aclassGrafico_html_af69c892fb04fc8f42220a312a5c122ac"><div class="ttname"><a href="classGrafico.html#af69c892fb04fc8f42220a312a5c122ac">Grafico::Campo</a></div><div class="ttdeci">std::function&lt; double(double, double)&gt; Campo</div><div class="ttdef"><b>Definition</b> grafico.h:126</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_9dbe3317d04b259e5582aecba81cb3e5.html">forms</a></li><li class="navelem"><a class="el" href="dir_c5361cc248d9c7a59f731d6e9dcccaac.html">include</a></li><li class="navelem"><b>grafico.h</b></li>
+    <li class="footer"><b>EasyMn</b> es creado y mantenido por <b>Dr. Jimmy Aguilar Mena</b>. Documentación Generada el Domingo, 27 de diciembre de 2026</li>
+  </ul>
+</div>
+</body>
+</html>

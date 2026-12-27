@@ -1,0 +1,133 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>EasyMn: Calculador de Raices:</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="EasyMN.png"/></td>
+  <td id="projectalign">
+   <div id="projectname">EasyMn<span id="projectnumber">&#160;8.3</span>
+   </div>
+   <div id="projectbrief">Para enseñanza de matemática numérica</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('Raices.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">Calculador de Raices:</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><div class="image">
+<img src="chart_curve.png" alt="" width="10cm"/>
+<div class="caption">
+Calculador de raices</div></div>
+<p>Esta sección del programa permite obtener los ceros (raíces) de funciones analíticas en intervalos determinados o a partir de algún punto inicial utilizando diversos métodos numéricos que el usuario puede elegir. Las funciones aceptadas están dadas por MuParser cuyas funciones y operadores disponibles se encuentran listados en la sección dedicada al Graficador de Funciones (Graficador.htm).</p>
+<p>Para los métodos de intervalo son necesarios la introducción de 2 puntos, por su parte para los métodos de punto inicial solo se necesita uno, la interfaz cambia automáticamente según sea el caso. En el caso del método de Newton-Raphson es necesario introducir la derivada analítica de la función, en el caso del método modificado solo es necesario introducir una aproximación de la derivada de la función en la raíz (puede ser en el punto inicial).</p>
+<p>El método de "Punto fijo" escribe la ecuación f(x)=0 como x=g(x) y repite x(n+1)=g(x(n)) a partir del punto inicial x0, hasta que dos valores seguidos difieren menos que el error pedido. La función g(x) se escribe en el campo "g(x):", que es el mismo de la derivada en los métodos de Newton. Hay muchas formas de elegir g: por ejemplo, para f(x)=x-cos(x) se puede usar g(x)=cos(x), y en general g(x)=x-f(x)/k con un número k adecuado. El método converge cuando |g'(x)|&lt;1 cerca de la raíz, y lo hace más rápido cuanto menor es |g'(x)|; si |g'(x)|&gt;1 los valores se alejan y el programa avisa que el método no convergió. El valor obtenido es un punto fijo de g: es una raíz de f solo si g(x)=x equivale a f(x)=0, y el programa avisa si no lo parece (por ejemplo con f(x)=sin(x) y g(x)=cos(x)).</p>
+<p>Con el punto fijo el gráfico no muestra f, sino el problema x=g(x): la curva y=g(x), en gris la recta y=x, y en naranja la "telaraña" de las iteraciones: desde la recta sube o baja hasta la curva (x(n), g(x(n))) y vuelve horizontalmente a la recta en (x(n+1), x(n+1)). El punto fijo es el corte de la curva con la recta, y se marca con un círculo. Si la telaraña se acerca girando alrededor del punto, g'(x) es negativa; si se acerca en escalera, es positiva.</p>
+<p>El método de "Steffensen" usa la misma g(x) y el mismo punto inicial que el punto fijo, pero acelera cada paso con el método delta cuadrado de Aitken: a partir de x(n) calcula los dos pasos del punto fijo g(x(n)) y g(g(x(n))) y toma x(n+1) = x(n) - (g(x(n))-x(n))² / (g(g(x(n))) - 2g(x(n)) + x(n)). Cerca del punto fijo suele converger cuadráticamente, como Newton, sin necesitar la derivada: con g(x)=cos(x) desde 1 llega a un error de 1e-10 en 4 pasos, cuando el punto fijo necesita 58. También converge en muchos casos en los que el punto fijo se aleja (|g'(x)|&gt;1), por ejemplo con g(x)=x²-2 desde 2.5 para f(x)=x²-x-2. Si el denominador se anula, el método se detiene: si g(x(n)) ya está a menos del error de x(n) se toma como resultado, y si no el programa avisa que el método no convergió (por ejemplo con g(x)=x+1, que no tiene punto fijo). Como en el punto fijo, el programa avisa si el valor obtenido no parece una raíz de f.</p>
+<p>Con Steffensen el gráfico es el mismo que con el punto fijo (y=g(x), la recta y=x y el punto fijo marcado con un círculo), pero la telaraña naranja muestra sus pasos: desde (x(n), x(n)) en la recta hace los dos pasos del punto fijo, hasta (x(n), g(x(n))), la recta, y (g(x(n)), g(g(x(n)))); después vuelve a (x(n), g(x(n))) por la recta que une esos dos puntos de la curva y la sigue hasta su corte con y=x, que es el nuevo valor x(n+1). Es decir, Steffensen reemplaza la curva por esa recta secante y salta a su punto fijo.</p>
+<p>La tabla de la derecha va mostrando los valores obtenidos en la medida que que avanzan las iteraciones.</p>
+<p>El botón "Ver gráfico" muestra de forma gráfica el proceso de convergencia hacia las raices y brinda la opción de guardar dichos gráficos.</p>
+<p>En la opción "Archivo" de la barra de herramientas se ofrecen las opciones de guardar un resumen del cálculo actual (iteraciones incluidas) en formato de texto plano; y la de exportar el gráfico actual en pantalla a los formatos pdf, jpg y png.</p>
+<p>Cuando se calculan las raíces por cualquiera de los métodos, la raíz se marca en el gráfico con un círculo verde.</p>
+<p>Con todos los métodos salvo el punto fijo y Steffensen, el gráfico muestra además cómo avanza el método en sus primeros 6 pasos, con los puntos donde se evalúa la función. Cada paso tiene su color, de naranja claro (el primero) a rojo (el último), y la raíz queda en el círculo verde:</p><ul>
+<li>en la bisección, en cada punto medio una línea va del eje x hasta la función: el signo de f en ese punto decide con qué mitad del intervalo se sigue;</li>
+<li>en regula-falsi, la cuerda que une los extremos del intervalo, que corta el eje x en el nuevo valor, y la línea que sube o baja desde ese corte hasta la función; la cuerda siguiente une ese punto con el extremo que se conserva;</li>
+<li>en Newton-Raphson, desde cada punto (x(n), f(x(n))) la tangente hasta el eje x, donde está x(n+1), y de ahí la línea hasta la función. En Newton modificado la recta tiene siempre la pendiente de la derivada inicial;</li>
+<li>en las secantes, la recta que pasa por los dos últimos puntos de la función, hasta su corte con el eje x en el nuevo valor, y de ahí la línea hasta la función. </li>
+</ul>
+</div></div><!-- contents -->
+</div><!-- PageDoc -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer"><b>EasyMn</b> es creado y mantenido por <b>Dr. Jimmy Aguilar Mena</b>. Documentación Generada el Domingo, 27 de diciembre de 2026</li>
+  </ul>
+</div>
+</body>
+</html>

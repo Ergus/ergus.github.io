@@ -1,0 +1,151 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>EasyMn: Solución de ecuaciones diferenciales:</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="EasyMN.png"/></td>
+  <td id="projectalign">
+   <div id="projectname">EasyMn<span id="projectnumber">&#160;8.3</span>
+   </div>
+   <div id="projectbrief">Para enseñanza de matemática numérica</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('EDO.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">Solución de ecuaciones diferenciales:</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><div class="image">
+<img src="Edo.png" alt="" width="10cm"/>
+<div class="caption">
+Ecuaciones diferenciales</div></div>
+<p>Esta sección resuelve ecuaciones diferenciales ordinarias de primer orden y'=f(x,y) con una condición inicial y(x0)=y0, por los métodos de Euler, Runge-Kutta y predictor-corrector. El programa calcula los valores de y desde x0 hasta el valor de "x final=".</p>
+<h2><a class="anchor" id="autotoc_md32"></a>
+Los datos</h2>
+<ul>
+<li>En "y'(x)=" se escribe f(x,y), que puede depender de x y de y; acepta las mismas funciones y operadores que el <a class="el" href="Graficador.html">graficador</a>. Por ejemplo, y/2 es la ecuación y'=y/2, cuya solución con y(0)=1 es exp(x/2).</li>
+<li>En la tabla "Valores iniciales" se escribe la condición inicial (x0, y0) en la primera fila. El predictor-corrector necesita además otros valores iniciales (ver más abajo).</li>
+<li>El paso se escribe en "h" o, si se prefiere, el número de pasos en "pasos": al cambiar uno de los dos el otro se actualiza.</li>
+</ul>
+<p>Si "x final" es menor que x0 la ecuación se integra hacia atrás, con el mismo paso. Si la distancia entre x0 y "x final" no es un número entero de pasos, el último tramo, más corto, se calcula también con el método elegido (con Runge-Kutta de orden 4 en el predictor-corrector, que necesita pasos iguales).</p>
+<h2><a class="anchor" id="autotoc_md33"></a>
+Los métodos</h2>
+<ul>
+<li>"Euler": avanza cada paso con la pendiente al inicio del paso, y(x+h)=y(x)+h*f(x,y). Es el más sencillo y su error es proporcional a h.</li>
+<li>"Runge-Kutta": combina varias pendientes dentro de cada paso. Con "Orden:" 2 se usa el método de Heun, con error proporcional a h², y con orden 4 el método clásico de Runge-Kutta, con error proporcional a h⁴.</li>
+<li>"Predictor-Corrector": usa los valores de f en los últimos puntos calculados. En cada paso predice y con la fórmula de Adams-Bashforth y la corrige con la de Adams-Moulton, de orden 2, 3 o 4. Un método de orden k necesita k valores iniciales, por lo que la tabla "Valores iniciales" tiene k filas: la primera es la condición inicial y las demás son los puntos siguientes, que deben estar separados por el paso h. Esos valores se pueden obtener, por ejemplo, con Runge-Kutta de orden 4 y un paso pequeño.</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md34"></a>
+El resultado</h2>
+<p>Al presionar "Calcular" el valor de y en "x final" se muestra en "y=" como "valor ± error". En Euler y en Runge-Kutta el error se estima repitiendo el cálculo con el doble del paso y comparando los dos resultados (extrapolación de Richardson). En el predictor-corrector solo se indica el orden de magnitud del error, h elevado al orden del método.</p>
+<p>La tabla "Resultado" muestra unos 50 valores intermedios de x y de y, que se pueden copiar, y el gráfico muestra la solución desde x0 hasta "x final".</p>
+<p>Si la función tiene un error, el campo se marca en rojo mientras se escribe y al calcular se muestra un mensaje con el problema y su posición. También se avisa si falta la condición inicial o alguno de los valores iniciales del predictor-corrector.</p>
+<h2><a class="anchor" id="autotoc_md35"></a>
+El gráfico</h2>
+<p>La solución del método elegido se dibuja con cuadrados rojos. Encima del botón "Calcular" hay dos opciones del gráfico:</p><ul>
+<li>"Campo de direcciones" (activa al empezar): dibuja detrás de la solución, en gris claro, una rejilla de 20×15 segmentos cortos. Cada uno tiene la pendiente f(x,y) en su centro, que es la dirección que la ecuación da a la solución que pasa por ese punto; por eso la solución sigue los segmentos. Todos miden lo mismo en pantalla aunque los ejes tengan escalas distintas, y al ampliar o desplazar el gráfico el campo se vuelve a calcular en la zona que se ve. No se dibujan segmentos donde f no tiene valor.</li>
+<li>"Comparar métodos": al calcular se dibujan también, unidas por líneas de colores, las soluciones de Euler, Runge-Kutta 2 y Runge-Kutta 4 con el mismo paso h, el mismo "x final" y la primera condición inicial, con sus nombres en una leyenda. Así se ve cómo Euler se aleja de la solución con un paso grande mientras Runge-Kutta 4 apenas cambia. El predictor-corrector no se compara porque necesita valores iniciales adicionales.</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md36"></a>
+El menú "Archivo"</h2>
+<ul>
+<li>"Exportar Gráfico": guarda el gráfico en formato png, jpg o pdf.</li>
+<li>"Guardar Resumen": agrega al final de un fichero de texto el método, el orden, las condiciones iniciales, la ecuación, el resultado y los valores intermedios del último cálculo.</li>
+</ul>
+<p>Si no se escribe la extensión, se agrega .txt (o .png, .jpg o .pdf en los gráficos). </p>
+</div></div><!-- contents -->
+</div><!-- PageDoc -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer"><b>EasyMn</b> es creado y mantenido por <b>Dr. Jimmy Aguilar Mena</b>. Documentación Generada el Domingo, 27 de diciembre de 2026</li>
+  </ul>
+</div>
+</body>
+</html>

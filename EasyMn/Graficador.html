@@ -1,0 +1,216 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>EasyMn: Graficador de Funciones:</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="EasyMN.png"/></td>
+  <td id="projectalign">
+   <div id="projectname">EasyMn<span id="projectnumber">&#160;8.3</span>
+   </div>
+   <div id="projectbrief">Para enseñanza de matemática numérica</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('Graficador.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">Graficador de Funciones:</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><div class="image">
+<img src="chart_curve2.png" alt="" width="10cm"/>
+<div class="caption">
+Graficador de funciones</div></div>
+<p>El graficador de funciones incorporado con la aplicación basa su funcionamiento completamente sobre MuParser, por lo que es dicha aplicación la que determina que funciones son aceptadas.</p>
+<p>El parser sigue la notación de operadores matemáticos tipo lenguaje C, común en C, C++, Java, C# y demás lenguajes equivalentes. También acepta un conjunto de funciones matemáticas más específicas, que no se encuentran disponibles en la mayoría de los compiladores sin el uso de librerías. La lista completa es: </p><center> <table border="0" width="100%">
+<tr>
+<td><b>Operadores</b></td><td><b>Funciones</b> </td></tr>
+<tr>
+<td><center> <table border="0" width="50%">
+<tr>
+<td><b>Operator</b> </td><td><b>Meaning</b> </td><td><b>Priority</b> </td></tr>
+<tr>
+<td><code>=</code> </td><td>assignement </td><td>-1 </td></tr>
+<tr>
+<td><code>&amp;&amp;</code> </td><td>logical and </td><td>1 </td></tr>
+<tr>
+<td><code>||</code> </td><td>logical or </td><td>2 </td></tr>
+<tr>
+<td><code>&lt;=</code> </td><td>less or equal </td><td>4 </td></tr>
+<tr>
+<td><code>&gt;=</code> </td><td>greater or equal </td><td>4 </td></tr>
+<tr>
+<td><code>!=</code> </td><td>not equal </td><td>4 </td></tr>
+<tr>
+<td><code>==</code> </td><td>equal </td><td>4 </td></tr>
+<tr>
+<td><code>&gt;</code> </td><td>greater than </td><td>4 </td></tr>
+<tr>
+<td><code>&lt;</code> </td><td>less than </td><td>4 </td></tr>
+<tr>
+<td><code>+</code> </td><td>addition </td><td>5 </td></tr>
+<tr>
+<td><code>-</code> </td><td>subtraction </td><td>5 </td></tr>
+<tr>
+<td><code>*</code> </td><td>multiplication </td><td>6 </td></tr>
+<tr>
+<td><code>/</code> </td><td>division </td><td>6 </td></tr>
+<tr>
+<td><code>^</code> </td><td>raise x to the power of y </td><td>7 </td></tr>
+</table>
+</center> </td><td><center> <table border="0" width="75%">
+<tr>
+<td><b>Name</b> </td><td><b>Argc.</b> </td><td><p class="starttd"><b>Explanation</b></p>
+<p class="endtd"></p>
+</td></tr>
+<tr>
+<td><code>sin</code> </td><td align="center">1 </td><td>sine function </td></tr>
+<tr>
+<td><code>cos</code> </td><td align="center">1 </td><td>cosine function </td></tr>
+<tr>
+<td><code>tan</code> </td><td align="center">1 </td><td>tangens function </td></tr>
+<tr>
+<td><code>asin</code> </td><td align="center">1 </td><td>arcus sine function </td></tr>
+<tr>
+<td><code>acos</code> </td><td align="center">1 </td><td>arcus cosine function </td></tr>
+<tr>
+<td><code>atan</code> </td><td align="center">1 </td><td>arcus tangens function </td></tr>
+<tr>
+<td><code>sinh</code> </td><td align="center">1 </td><td>hyperbolic sine function </td></tr>
+<tr>
+<td><code>cosh</code> </td><td align="center">1 </td><td>hyperbolic cosine </td></tr>
+<tr>
+<td><code>tanh</code> </td><td align="center">1 </td><td>hyperbolic tangens function </td></tr>
+<tr>
+<td><code>asinh</code> </td><td align="center">1 </td><td>hyperbolic arcus sine function </td></tr>
+<tr>
+<td><code>acosh</code> </td><td align="center">1 </td><td>hyperbolic arcus tangens function </td></tr>
+<tr>
+<td><code>atanh</code> </td><td align="center">1 </td><td>hyperbolic arcur tangens function </td></tr>
+<tr>
+<td><code>log2</code> </td><td align="center">1 </td><td>logarithm to the base 2 </td></tr>
+<tr>
+<td><code>log10</code> </td><td align="center">1 </td><td>logarithm to the base 10 </td></tr>
+<tr>
+<td><code>log</code> </td><td align="center">1 </td><td>logarithm to the base 10 </td></tr>
+<tr>
+<td><code>ln</code> </td><td align="center">1 </td><td>logarithm to base e (2.71828...) </td></tr>
+<tr>
+<td><code>exp</code> </td><td align="center">1 </td><td>e raised to the power of x </td></tr>
+<tr>
+<td><code>sqrt</code> </td><td align="center">1 </td><td>square root of a value </td></tr>
+<tr>
+<td><code>sign</code> </td><td align="center">1 </td><td>sign function -1 if x&lt;0; 1 if x&gt;0 </td></tr>
+<tr>
+<td><code>rint</code> </td><td align="center">1 </td><td>round to nearest integer </td></tr>
+<tr>
+<td><code>abs</code> </td><td align="center">1 </td><td>absolute value </td></tr>
+<tr>
+<td><code>min</code> </td><td align="center">var. </td><td>min of all arguments </td></tr>
+<tr>
+<td><code>max</code> </td><td align="center">var. </td><td>max of all arguments </td></tr>
+<tr>
+<td><code>sum</code> </td><td align="center">var. </td><td>sum of all arguments </td></tr>
+<tr>
+<td><code>avg</code> </td><td align="center">var. </td><td>mean value of all arguments </td></tr>
+</table>
+</center> </td></tr>
+</table>
+</center><p>Para más detalles sobre el uso de todas las funciones dirgíjase a la página de MuParser: <a href="http://beltoforion.de">http://beltoforion.de</a>. La interfaz Gráfica es altamente intuitiva, solo necesita que se le introduzca la función a graficay y el intervalo de interéz, ofrece la caracteristica extra de que si detecta raíces en el intervalo, ofrece la opción de pasar al determinador de raíces directamente con el botón "Calcular raíz".</p>
+<p>Una vez graficada la función puede introducir valores en el recuadro junto a "x=" para conocer el resultado de evaluar la función en dicho punto. Si al cambiar la ventana de tamaño el gráfico sufre algún tipo de distorsión indeseado, presione "Graficar" para renovar el gráfico. Dada la naturaleza del graficador, no es recomendable utilizarlo para funciones que sufran muchos cambios bruscos durante el intervalo.</p>
+<p>En todos los gráficos del programa la rueda del ratón amplía o reduce la vista alrededor del cursor (con Control solo el eje x, con Mayúsculas solo el eje y), y arrastrar con el botón izquierdo la desplaza; tras hacer clic en el gráfico, las flechas del teclado también la mueven, una décima parte de lo que se ve cada vez. Arrastrar no cuenta como clic. Al mover el ratón sobre el gráfico se muestran las coordenadas del cursor en la esquina superior derecha. El doble clic, o la opción "Vista original" del menú del botón derecho, vuelve al rango calculado. Las funciones (la graficada, la de ajuste, el polinomio interpolador y la función integrada) se vuelven a calcular en la zona que se ve; los datos, como los nodos, las iteraciones o la solución de la ecuación diferencial, solo están donde se calcularon.</p>
+<p>La opción exportar de la barra de herramientas permite salvar el gráfico que se encuentre en pantalla a los formatos png, jpg y pdf. </p>
+</div></div><!-- contents -->
+</div><!-- PageDoc -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer"><b>EasyMn</b> es creado y mantenido por <b>Dr. Jimmy Aguilar Mena</b>. Documentación Generada el Domingo, 27 de diciembre de 2026</li>
+  </ul>
+</div>
+</body>
+</html>

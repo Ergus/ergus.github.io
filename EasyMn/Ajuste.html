@@ -1,0 +1,164 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>EasyMn: Ajuste de curvas:</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="EasyMN.png"/></td>
+  <td id="projectalign">
+   <div id="projectname">EasyMn<span id="projectnumber">&#160;8.3</span>
+   </div>
+   <div id="projectbrief">Para enseñanza de matemática numérica</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('Ajuste.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">Ajuste de curvas:</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><div class="image">
+<img src="fitter.png" alt="" width="10cm"/>
+<div class="caption">
+Ajuste de curvas</div></div>
+<p>Esta sección ajusta una función a un conjunto de datos por el método de mínimos cuadrados: busca los coeficientes C0, C1, ... que hacen mínima la suma de los cuadrados de las diferencias entre los datos y la función. A diferencia de la <a class="el" href="Interpolador.html">interpolación</a>, la función no tiene que pasar por todos los puntos, por lo que se pueden usar muchos datos con un modelo sencillo.</p>
+<h2><a class="anchor" id="autotoc_md0"></a>
+Los datos</h2>
+<p>El número de puntos se elige en "Puntos" (de 2 a 500) y los datos pueden venir de tres orígenes:</p>
+<ul>
+<li>"Manual": se escriben los valores de x y de y en la tabla.</li>
+<li>"Fichero": se abre un fichero de texto con un par de valores x y por línea, separados por espacios o tabuladores. El número de puntos se ajusta al fichero y el gráfico muestra los puntos enseguida. Ese es el mismo formato de "Archivo-&gt;Exportar Datos".</li>
+<li>"Función": se escribe una función de x y un intervalo, y la tabla se llena sola con los puntos de la función repartidos por igual en el intervalo, un momento después de terminar de escribir (no con cada tecla). Mientras la función o el intervalo están incompletos la tabla no cambia. Si algo no es válido el campo se pinta de rojo, con el error al dejar el ratón encima; por ejemplo, el intervalo cuando el mínimo y el máximo son iguales. Al elegir "Función" con la función y el intervalo ya escritos, la tabla se llena enseguida.</li>
+</ul>
+<p>Las tablas se pueden copiar y pegar como en una hoja de cálculo, de la misma forma que en la <a class="el" href="Interpolador.html">interpolación</a>. La opción "Ir a Interpolación" pasa a la sección de interpolación con los mismos datos.</p>
+<h2><a class="anchor" id="autotoc_md1"></a>
+El tipo de ajuste</h2>
+<ul>
+<li>"Polinomio de grado": ajusta un polinomio del grado elegido, C0+C1*x+C2*x^2+..., que la tabla del modelo muestra con los exponentes como superíndices (C0 +C1·x +C2·x²). Con un grado igual al número de puntos menos uno el polinomio pasa por todos los puntos y es el mismo de la interpolación.</li>
+<li>"Predeterminada": ajusta uno de los modelos de la lista, por ejemplo C0*sin(x)+C1*cos(x) o C0*ln(x).</li>
+<li>"Modelo lineal": se elige el número de "términos" y en la tabla del modelo se escribe la función de x de cada término. Por ejemplo, con tres términos 1, x y exp(x) se ajusta C0*1+C1*x+C2*exp(x). Las celdas de los términos se ven como campos de texto y los nombres de los coeficientes con el fondo de la ventana. Basta un clic en la celda de un término para escribirlo, y la columna se ensancha con lo escrito; Tab pasa al término siguiente y Mayúsculas+Tab al anterior. Los términos aceptan las mismas funciones que el <a class="el" href="Graficador.html">graficador</a> y se revisan mientras se escriben, como los demás campos de función: la celda se pinta de rojo si tiene un error (que se ve al dejar el ratón encima) y se sugieren los nombres de funciones y constantes. El modelo es lineal porque los coeficientes solo multiplican a cada término.</li>
+</ul>
+<p>Los puntos se dibujan en cuanto hay datos, sin calcular: también al escribirlos a mano, en cuanto una fila tiene x e y. Al cambiar un dato de la tabla, el tipo de ajuste o el origen de los datos, el resultado anterior se borra (la función de la que salen los datos se conserva al cambiar el tipo de ajuste) y el gráfico se queda solo con los puntos hasta que se vuelve a calcular.</p>
+<h2><a class="anchor" id="autotoc_md2"></a>
+Los resultados</h2>
+<p>Al presionar "Calcular" se muestra la función ajustada en "y(x)=" y los coeficientes en la tabla de "Resultados". La función se escribe con los exponentes como superíndices y el producto como un punto, pero al copiarla (Ctrl+C o el menú del botón derecho) se copia como se escribe en EasyMn, para pegarla en cualquier campo de función.</p>
+<p>Junto a los coeficientes se muestra la calidad del ajuste:</p>
+<ul>
+<li>R² es el coeficiente de determinación, R² = 1 - SSres/SStot, donde SSres es la suma de los cuadrados de los residuos (dato menos ajuste) y SStot la de las diferencias entre los datos y su media. Indica qué parte de la variación de y explica el ajuste: 1 si la función pasa por todos los puntos y 0 si no explica más que la media. Se calcula con los coeficientes exactos, no con los redondeados que se muestran.</li>
+<li>R es la raíz de R². Con una recta (polinomio de grado 1) es el coeficiente de correlación lineal y lleva el signo de la pendiente: cerca de 1 o de -1 los puntos están casi en una recta.</li>
+<li>Si el modelo no tiene un término constante, el ajuste puede ser peor que la media y R² sale negativo; entonces R no existe y no se muestra. Si todos los valores de y son iguales, R² no está definido.</li>
+</ul>
+<p>Un R² cercano a 1 no prueba que el modelo sea el correcto: un polinomio de grado alto pasa por todos los puntos con R²=1 aunque oscile entre ellos. Conviene mirar también el gráfico.</p>
+<h2><a class="anchor" id="autotoc_md3"></a>
+Las ecuaciones normales</h2>
+<p>Los coeficientes de mínimos cuadrados son la solución de un sistema de ecuaciones lineales, las ecuaciones normales: </p><pre class="fragment">(AᵀA)·C = Aᵀy
+</pre><p> donde la columna k de la matriz A es el término k del modelo evaluado en cada punto (en el polinomio, x^k). La fila j del sistema dice que la suma sobre los puntos de fj(x)·fk(x)·Ck, para todos los k, es igual a la suma de fj(x)·y. Hay una ecuación y una incógnita por coeficiente, sin importar el número de puntos.</p>
+<p>Después de calcular, el botón "Ver sistema" abre una tabla con ese sistema: una fila por ecuación con el coeficiente de cada incógnita, el signo "=" y el lado derecho (b), como en la sección de <a class="el" href="Sistemas.html">sistemas de ecuaciones</a>, y en la última fila la solución, que son los coeficientes del ajuste. Los valores se pueden copiar. EasyMn calcula el ajuste con una factorización QR de A, que da la misma solución con menos error de redondeo que resolver las ecuaciones normales; con un polinomio de grado alto las ecuaciones normales pierden precisión. El botón se desactiva al cambiar los datos o el tipo de ajuste.</p>
+<p>En el campo "x=" se puede evaluar la función ajustada en cualquier punto; el valor aparece en "y=" y se marca en el gráfico, que muestra los datos y la función ajustada, con dos líneas claras del mismo color: una vertical en x y otra horizontal en y, que se cruzan sobre la curva, y los valores de x y de y junto a los ejes. También se puede hacer clic en el gráfico para evaluar la función en ese valor de x. Fuera de los datos la función sigue en un azul tenue hasta el borde de la vista, también al ampliar o desplazar el gráfico: es la extrapolación, menos fiable que el ajuste entre los datos.</p>
+<p>Si un término del modelo tiene un error, se muestra un mensaje que indica el término y el problema en lugar del resultado.</p>
+<h2><a class="anchor" id="autotoc_md4"></a>
+El método</h2>
+<p>El ajuste resuelve el sistema sobredeterminado de mínimos cuadrados con una descomposición QR, que es más precisa que formar y resolver las ecuaciones normales, sobre todo con polinomios de grado alto. Aun así, un polinomio de grado alto puede oscilar mucho entre los puntos: un grado bajo suele describir mejor la tendencia de los datos.</p>
+<h2><a class="anchor" id="autotoc_md5"></a>
+El menú "Archivo"</h2>
+<ul>
+<li>"Exportar Gráficos": guarda el gráfico en formato png, jpg o pdf.</li>
+<li>"Guardar Resumen": agrega al final de un fichero de texto el modelo, los datos, los coeficientes y R² del último cálculo.</li>
+<li>"Exportar Datos": guarda los datos de la tabla en un fichero que se puede volver a abrir; reemplaza el fichero si ya existe.</li>
+<li>"Abrir": abre un fichero de datos, como la opción "Fichero".</li>
+</ul>
+<p>Si no se escribe la extensión, se agrega .txt (o .png, .jpg o .pdf en los gráficos). </p>
+</div></div><!-- contents -->
+</div><!-- PageDoc -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer"><b>EasyMn</b> es creado y mantenido por <b>Dr. Jimmy Aguilar Mena</b>. Documentación Generada el Domingo, 27 de diciembre de 2026</li>
+  </ul>
+</div>
+</body>
+</html>

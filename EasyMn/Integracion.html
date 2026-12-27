@@ -1,0 +1,150 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>EasyMn: Integración numérica:</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="EasyMN.png"/></td>
+  <td id="projectalign">
+   <div id="projectname">EasyMn<span id="projectnumber">&#160;8.3</span>
+   </div>
+   <div id="projectbrief">Para enseñanza de matemática numérica</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('Integracion.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">Integración numérica:</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><div class="image">
+<img src="integra.png" alt="" width="10cm"/>
+<div class="caption">
+Integración numérica</div></div>
+<p>Esta sección calcula la integral definida de una función f(x) en un intervalo [a ; b] por los métodos de los trapecios, el punto medio, Simpson, Simpson 3/8, Gauss y Romberg. La función se escribe en el campo "f(x)=" y acepta las mismas funciones y operadores que el <a class="el" href="Graficador.html">graficador</a>.</p>
+<h2><a class="anchor" id="autotoc_md37"></a>
+El intervalo y el paso</h2>
+<p>Los extremos del intervalo se escriben en "Intervalo". Todos los métodos salvo Gauss dividen el intervalo en partes iguales; el tamaño de cada parte se escribe en "h=" o, si se prefiere, el número de partes en "Pasos": al cambiar uno de los dos el otro se actualiza.</p>
+<p>El número de partes tiene que ser entero (par en Simpson y múltiplo de 3 en Simpson 3/8), por lo que después de calcular el campo "h=" muestra el paso que realmente se usó. Por ejemplo, en [0 ; 4] con h=0.3 se usan 13 partes de 0.3077 en los trapecios y en el punto medio, 14 partes de 0.2857 en Simpson y 15 partes de 0.2667 en Simpson 3/8.</p>
+<h2><a class="anchor" id="autotoc_md38"></a>
+Los métodos</h2>
+<ul>
+<li>"Trapecios": une los puntos de la función con rectas. Su error es proporcional a h².</li>
+<li>"Punto medio": aproxima la función en cada parte por su valor en el centro (rectángulos). Su error también es proporcional a h², pero suele ser la mitad del de los trapecios y de signo contrario. No evalúa la función en los extremos, por lo que sirve aunque no esté definida en ellos.</li>
+<li>"Simpson": une los puntos de tres en tres con parábolas. Necesita un número par de partes y su error es proporcional a h⁴, por lo que con el mismo paso suele ser mucho más preciso que los trapecios.</li>
+<li>"Simpson 3/8": une los puntos de cuatro en cuatro con polinomios cúbicos. Necesita un número de partes múltiplo de 3; su error también es proporcional a h⁴ y es algo menor que el de Simpson con el mismo paso.</li>
+<li>"Gauss": evalúa la función en los puntos de Gauss-Legendre del "Orden" elegido (de 2 a 8), sin usar el paso. Con orden m integra de forma exacta los polinomios de grado hasta 2m-1.</li>
+<li>"Romberg": parte de los trapecios, o de Simpson, con el paso h y divide el paso a la mitad en cada nivel, combinando los resultados para eliminar los términos del error (extrapolación de Richardson). Se detiene cuando la diferencia entre los dos últimos valores es menor que el "error" pedido, o después de 16 niveles. El botón "Ver tabla" muestra la tabla de Romberg: la primera columna es el método de base con cada paso y las siguientes son las extrapolaciones.</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md39"></a>
+El resultado</h2>
+<p>Al presionar "Calcular" el resultado se muestra como "valor ± error". El error es una estimación:</p>
+<ul>
+<li>en los trapecios, el punto medio y los dos Simpson se repite el cálculo con la mitad del paso y se compara con el primero (4/3 de la diferencia en los dos primeros y 16/15 en los Simpson);</li>
+<li>en Gauss se compara la integral en todo el intervalo con la suma de las integrales en sus dos mitades;</li>
+<li>en Romberg es la diferencia entre los dos últimos valores de la diagonal de la tabla.</li>
+</ul>
+<p>El gráfico muestra la función en el intervalo y colorea el área entre la función y el eje x. Las partes por debajo del eje restan en la integral.</p>
+<p>Con los trapecios, el punto medio y los dos Simpson, si el intervalo tiene como mucho 50 partes, el gráfico muestra en naranja las piezas que usa el método: los rectángulos del punto medio, los trapecios, o las parábolas y cúbicas de Simpson, con los puntos donde se evalúa la función. En ese caso el área coloreada es la de las piezas, y la diferencia con la curva de la función es el error del método. Con más partes, con Gauss y con Romberg solo se colorea el área bajo la función.</p>
+<p>Si la función tiene un error, el campo se marca en rojo mientras se escribe y al calcular se muestra un mensaje con el problema y su posición, en lugar del resultado.</p>
+<h2><a class="anchor" id="autotoc_md40"></a>
+El menú "Archivo"</h2>
+<ul>
+<li>"Exportar Gráfico": guarda el gráfico en formato png, jpg o pdf.</li>
+<li>"Guardar Resumen": agrega al final de un fichero de texto el método, el intervalo, el paso o el orden, la función y el resultado del último cálculo; con Romberg también se guarda la tabla.</li>
+</ul>
+<p>Si no se escribe la extensión, se agrega .txt (o .png, .jpg o .pdf en los gráficos). </p>
+</div></div><!-- contents -->
+</div><!-- PageDoc -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer"><b>EasyMn</b> es creado y mantenido por <b>Dr. Jimmy Aguilar Mena</b>. Documentación Generada el Domingo, 27 de diciembre de 2026</li>
+  </ul>
+</div>
+</body>
+</html>
